@@ -1,43 +1,68 @@
 {
-  "name": "sᴛʀᴀɴɢᴇʀ-ʙᴀɴᴀʟʟ",
-  "description": "Telegram's bilek migic.",
-  "keywords": ["python", "telegram"],
-  "logo": "https://graph.org/file/1d11deb9c55d1301e9cae.jpg",
-  "repository": "https://github.com/itzshukla/STRANGER-BANALL",
-  "stack": "container",
-  "addons": [
-      {
-         "options": {
-            "version": "15"
-         },
-         "plan": "heroku-postgresql"
-      }
-   ],
-   "buildpacks": [
-    {
-      "url": "https://github.com/heroku/heroku-buildpack-python"
+  "name": "Vion BanAll Bot",
+  "description": "Superfast Telethon BanAll & UnbanAll Bot with MongoDB.",
+  "repository": "https://github.com/itzshukla/BanallBot",
+  "keywords": ["telegram", "telethon", "banall", "moderation", "mongodb"],
+  "env": {
+    "API_ID": {
+      "description": "Get this from my.telegram.org",
+      "required": true
     },
+    "API_HASH": {
+      "description": "Get this from my.telegram.org",
+      "required": true
+    },
+    "BOT_TOKEN": {
+      "description": "Bot token from @BotFather",
+      "required": true
+    },
+    "OWNER_ID": {
+      "description": "Bot owner Telegram user ID",
+      "required": true
+    },
+    "LOGGER_ID": {
+      "description": "Log group/channel ID (e.g. -100...)",
+      "required": true
+    },
+    "MONGO_URI": {
+      "description": "MongoDB connection string",
+      "required": true
+    },
+    "SHUKLA": {
+      "description": "Space-separated protected user IDs (never banned)",
+      "value": "",
+      "required": false
+    },
+    "VIONS": {
+      "description": "Space-separated protected chat IDs (bot won't banall here)",
+      "value": "",
+      "required": false
+    },
+    "UPDATE_CHANNEL": {
+      "description": "Updates channel username without @",
+      "value": "VionBots",
+      "required": false
+    },
+    "SUPPORT_GROUP": {
+      "description": "Support group username without @",
+      "value": "VionSupport",
+      "required": false
+    },
+    "OWNER_USERNAME": {
+      "description": "Owner username without @",
+      "value": "PyxGo",
+      "required": false
+    }
+  },
+  "buildpacks": [
     {
-      "url": "https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest"
+      "url": "heroku/python"
     }
   ],
-  "env": {
-        "BOT_TOKEN": {
-            "description": "A bot token from @BotFather",
-            "required": true
-        },
-        "API_ID": {
-            "description": "App ID from my.telegram.org/apps",
-            "required": true
-        },
-        "API_HASH": {
-            "description": "App Hash from my.telegram.org/apps",
-            "required": true
-        },
-        "OWNER_ID": {
-            "description": "Owner's numeric ID",
-            "required": true
-        }
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "basic"
     }
+  }
 }
-
