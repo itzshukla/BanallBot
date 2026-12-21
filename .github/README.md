@@ -1,8 +1,22 @@
-<div align="center">
+<p align="center">
+  <a href="https://github.com/itzshukla/MultiBanall">
+    <img src="https://files.catbox.moe/q6p034.png" alt="Vion Multi Banall" width="100%">
+  </a>
+</p>
 
-# ⚡ Vion BanAll Bot
+<h3 align="center">
+  ─「 ᎠᎬᏢᏞϴᎽ ϴΝ ᎻᎬᎡϴᏦႮ 」─
+</h3>
 
-**A fast, lightweight, Telethon-based mass moderation bot with MongoDB support and a clean small-caps UI.**
+<p align="center">
+  <a href="https://dashboard.heroku.com/new?template=https://github.com/itzshukla/MultiBanall">
+    <img src="https://img.shields.io/badge/Deploy%20On%20Heroku-purple?style=for-the-badge&logo=heroku" width="220" height="38.45" alt="Deploy On Heroku"/>
+  </a>
+</p>
+
+<p align="center">
+  ━━━━━━━━━━━━━━━━━━━━━━
+</p>
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![Telethon](https://img.shields.io/badge/Telethon-Async-orange.svg)](https://docs.telethon.dev/)
@@ -45,12 +59,6 @@
 | `/stats` | View live MongoDB user/group counts and uptime |
 | `/leave` | Leave the current group or a specified chat ID |
 | `/restart` | Restart the bot process |
-
----
-
-## 🚀 Deploy on Heroku
-
-[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/itzshukla/BanallBot)
 
 ---
 
