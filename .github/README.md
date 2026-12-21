@@ -1,59 +1,82 @@
-<h3 align="center"><strong><code>BanallBot 🚀</code></strong></h3>
+<div align="center">
 
-<img src="https://github.com/itzshukla/STRANGER-BANALL" alt="Unable To serve You">
-<blockquote>
-<strong><i>❍&nbsp;Telegram banall bot! Use it on your own risk we are not responsible for any kind of problems 💫💝!</i></strong><br><br>
-</blockquote>
-<p>
-<details>
-<summary><h4><strong><i>Requirements🎀</i></strong></h4></summary>
-❍ <code>API_ID</code><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;➥ <strong>Get it from</strong> <a href="https://my.telegram.org/auth"><code>HERE!</code></a><br>
-❍ <code>API_HASH</code><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;➥ <strong>Get it from</strong> <a href="https://my.telegram.org/auth"><code>HERE!</code></a><br>
-❍ <code>BOT_TOKEN</code><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;➥ <strong>Get it from</strong> <a href="https://t.me/Botfather"><code>@BOTFATHER</code></a><br>
-❍ <code>OWNER_ID</code><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;➥ <strong>Get it from</strong> <a href="https://t.me/StrangerSuperbot"><code>@StrangerSuperbot</code></a>
-</details><details>
-<summary><h4><strong><i>Commands⚙️🛠️</i></strong></h4></summary>
-&nbsp;◍&nbsp;<code>/ping</code>&nbsp;:&nbsp;<strong>To Check Bot Ping Status.</strong><br>
-&nbsp;◍&nbsp;<code>/banall</code>&nbsp;:&nbsp;<strong>Do Check yourself</strong><br>
-&nbsp;◍&nbsp;<code>/leave</code>&nbsp;:&nbsp;<strong>Do Check yourself.</strong><br>
-&nbsp;◍&nbsp;<code>/restart</code>&nbsp;:&nbsp;<strong>Do Check yourself.</strong>
-</details><details>
-<summary><h4><strong>❍&nbsp;Deploy On Heroku 🚀.</strong></h4></summary>
-<blockquote><strong>Hey You can deploy this bot on <code>Heroku</code> very easly from here!!</strong><br><br>
-<a href="https://heroku.com/deploy?template=https://github.com/itzshukla/STRANGER-BANALL"><img src="https://img.shields.io/badge/Deploy%20To%20HerokBanallp?style=for-the-badge&logo=heroku" width="200""/></a>
-</blockquote> 
-</details>
-</p>
-<p>
-<h3><strong><i>Forks nd Stars🍽️</i></strong></h3>
-<pre>
-<p align="center">
-<img src="https://img.shields.io/github/license/itzshukla/STRANGER-BANALL.svg"> <img src="https://img.shields.io/github/forks/itzshukla/STRANGER-BANALL.svg"> <img src="https://img.shields.io/github/stars/itzshukla/STRANGER-BANALL.svg">
-<a href="https://github.com/itzshukla/STRANGER-BANALL"><img src="https://github-readme-stats.vercel.app/api/pin/?username=itzshukla&repo=STRANGER-BANALL&theme=blue-green"></a>
-<a href="https://github.com/itzshukla/STRANGER-BANALL/fork"><img src="https://img.shields.io/badge/Fork%20STRANGER-BANALL%20-black?style=for-the-badge&logo=github"></a>
-</P>
-</pre>
-</p>
-<p>
-<details>
-<summary><h3><strong>Credits💕</strong></h3></summary>
-<strong>All credit Goes To</strong>&nbsp;<code>𝐒𝐇𝐈𝐕𝐀𝐍𝐒𝐇 𝐒𝐇𝐔𝐊𝐋𝐀 𓆩💗𓆪</code><br>
-<code>Telegram:- <a href="https://t.me/SHIVANSH39">ＹＯUＲ S H I V A N S H،"(💛</a></code><br>
-<code>Github:- <a href="https://github.com/itzshukla">itzshukla</a></code><br>
-</details>
-</p>
+# ⚡ Vion BanAll Bot
 
-<p><h3><strong>Support 🇮🇳</strong></h3>
-<a href="https://t.me/mastiwithfriendsx"><img src="https://img.shields.io/badge/Support%20%20Group-black?style=for-the-badge&logo=telegram"></a>
-</p>
+**A fast, lightweight, Telethon-based mass moderation bot with MongoDB support and a clean small-caps UI.**
 
-<p><h3><strong>Contributors 👩‍💻</strong></h3>
-<a href = "https://github.com/itzshukla/STRANGER-BANALL/graphs/contributors">
-<img src = "https://contrib.rocks/image?repo=itzshukla/STRANGER-BANALL" height="30px"/>
-</a><br><br>
-<strong>Made with <a href="https://python.org"><code>Python🐍</code></a></strong>
-</p>
+[![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
+[![Telethon](https://img.shields.io/badge/Telethon-Async-orange.svg)](https://docs.telethon.dev/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-Motor-green.svg)](https://www.mongodb.com/)
+[![Repo](https://img.shields.io/badge/GitHub-BanallBot-black.svg)](https://github.com/itzshukla/BanallBot)
+
+</div>
+
+---
+
+## ✨ Features
+
+- **Superfast Mass Actions:** Batched async execution (`asyncio.gather`) for `/banall` and `/unbanall`.
+- **FloodWait Protection:** Automatic `FloodWaitError` handling with retry logic so the bot stays stable.
+- **Protected Lists:**
+  - `SHUKLA` — User IDs that are never banned.
+  - `VIONS` — Chat/Group IDs where `/banall` and `/unbanall` are disabled.
+- **MongoDB Persistence:** Tracks served users and groups for `/stats` and `/broadcast`.
+- **Interactive UI:** Small-caps inline menus (`Help`, `About`, `Moderation`, `Utility & Owner`).
+- **Logger Support:** Sends new user start and group join alerts to your `LOGGER_ID`.
+
+---
+
+## 🛠 Commands
+
+### Public Commands
+| Command | Description |
+| :--- | :--- |
+| `/start` | Start the bot and open the main menu |
+| `/help` | Open the interactive command center |
+| `/banall` | Ban all non-admin, non-protected members in a group |
+| `/unbanall` | Unban all banned members in a group |
+| `/ping` | Check bot latency and uptime |
+| `/repo` | Get repository and network links |
+
+### Owner Commands
+| Command | Description |
+| :--- | :--- |
+| `/broadcast` | Broadcast a text or replied message to all users and groups |
+| `/stats` | View live MongoDB user/group counts and uptime |
+| `/leave` | Leave the current group or a specified chat ID |
+| `/restart` | Restart the bot process |
+
+---
+
+## 🚀 Deploy on Heroku
+
+[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/itzshukla/BanallBot)
+
+---
+
+## ⚙️ Environment Variables
+
+| Variable | Required | Description |
+| :--- | :---: | :--- |
+| `API_ID` | Yes | Telegram API ID from [my.telegram.org](https://my.telegram.org) |
+| `API_HASH` | Yes | Telegram API Hash from [my.telegram.org](https://my.telegram.org) |
+| `BOT_TOKEN` | Yes | Bot token from [@BotFather](https://t.me/BotFather) |
+| `OWNER_ID` | Yes | Your Telegram numeric user ID |
+| `LOGGER_ID` | Yes | Log group/channel ID (e.g., `-1001234567890`) |
+| `MONGO_URI` | Yes | MongoDB connection string |
+| `SHUKLA` | No | Space-separated protected user IDs (never banned) |
+| `VIONS` | No | Space-separated protected chat IDs (bot won't run ban/unban here) |
+| `UPDATE_CHANNEL` | No | Updates channel username without `@` (default: `VionBots`) |
+| `SUPPORT_GROUP` | No | Support group username without `@` (default: `VionSupport`) |
+| `OWNER_USERNAME` | No | Owner username without `@` (default: `PyxGo`) |
+
+---
+
+## 💻 Local / VPS Setup
+
+```bash
+git clone [https://github.com/itzshukla/BanallBot](https://github.com/itzshukla/BanallBot)
+cd BanallBot
+pip install -r requirements.txt
+cp .env.example .env  # or export your environment variables
+python3 main.py
